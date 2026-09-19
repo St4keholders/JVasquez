@@ -39,3 +39,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# migration reference files
+MIGRACION-NEXTJS.md
+juan-vasquez-hdv-final.html

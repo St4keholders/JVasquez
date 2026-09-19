@@ -1,0 +1,52 @@
+.desktop {
+  position: relative;
+  width: 100%;
+  height: 100svh;
+  min-height: 560px;
+  overflow: hidden;
+  isolation: isolate;
+  background: #8FBEE0;
+}
+
+.layer {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center 28%;
+  background-repeat: no-repeat;
+  pointer-events: none;
+}
+
+.layerBlur {
+  background-image: var(--img-blur);
+}
+
+.layerSharp {
+  background-image: var(--img-sharp);
+  opacity: 0;
+  transition: opacity .35s var(--ease);
+  -webkit-mask-image: radial-gradient(circle at var(--mx, 50%) var(--my, 50%),
+      #000 0%, #000 14%, rgba(0,0,0,.55) 24%, transparent 38%);
+  mask-image: radial-gradient(circle at var(--mx, 50%) var(--my, 50%),
+      #000 0%, #000 14%, rgba(0,0,0,.55) 24%, transparent 38%);
+}
+
+.isPointing .layerSharp {
+  opacity: 1;
+}
+
+.layerVignette {
+  background: radial-gradient(ellipse at 50% 40%, transparent 45%, rgba(21,43,61,.20) 100%);
+}
+
+@media (max-width: 860px) {
+  .layerBlur,
+  .layerSharp {
+    background-image: var(--img-mobile);
+    background-position: center 20%;
+  }
+
+  .layerSharp {
+    display: none;
+  }
+}

@@ -1,0 +1,160 @@
+.window {
+  position: absolute;
+  z-index: 100;
+  width: min(440px, calc(100vw - 40px));
+  max-height: min(560px, calc(100svh - 150px));
+  display: flex;
+  flex-direction: column;
+  border-radius: 24px;
+  background: var(--glass-bg-strong);
+  -webkit-backdrop-filter: blur(30px) saturate(180%);
+  backdrop-filter: blur(30px) saturate(180%);
+  border: 1px solid var(--glass-brd);
+  box-shadow: 0 20px 60px rgba(10,30,50,.34), 0 4px 14px rgba(10,30,50,.18), inset 0 1px 0 var(--glass-hi);
+  overflow: hidden;
+  animation: winIn .34s var(--spring);
+}
+
+@keyframes winIn {
+  from {
+    opacity: 0;
+    transform: scale(.93) translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.isClosing {
+  animation: winOut .18s var(--ease) forwards !important;
+}
+
+@keyframes winOut {
+  to {
+    opacity: 0;
+    transform: scale(.95);
+  }
+}
+
+.bar {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 12px 14px;
+  border-bottom: 1px solid rgba(255,255,255,.26);
+  background: rgba(255,255,255,.14);
+  cursor: grab;
+  user-select: none;
+  flex: none;
+}
+
+.bar:active {
+  cursor: grabbing;
+}
+
+.title {
+  flex: 1;
+  text-align: center;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--deep);
+  margin-left: 30px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Botón de cierre */
+.closeBtn {
+  flex: none;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: rgba(255,255,255,.42);
+  border: 1px solid rgba(255,255,255,.6);
+  box-shadow: 0 2px 6px rgba(10,30,50,.16), inset 0 1px 0 rgba(255,255,255,.8);
+  color: var(--deep);
+  transition: background .18s var(--ease), transform .18s var(--spring), color .18s var(--ease);
+}
+
+.closeBtn svg {
+  width: 15px;
+  height: 15px;
+  stroke-width: 2.4;
+}
+
+.closeBtn:hover,
+.closeBtn:focus-visible {
+  background: #FF5F57;
+  color: #fff;
+  border-color: rgba(255,255,255,.5);
+  transform: scale(1.09);
+}
+
+.closeBtn:active {
+  transform: scale(.94);
+}
+
+.body {
+  padding: 22px 24px 26px;
+  overflow-y: auto;
+  color: var(--deep);
+  font-size: 14px;
+  line-height: 1.62;
+  overscroll-behavior: contain;
+}
+
+.body::-webkit-scrollbar {
+  width: 7px;
+}
+
+.body::-webkit-scrollbar-thumb {
+  background: rgba(21,43,61,.22);
+  border-radius: 4px;
+}
+
+@media (max-width: 860px) {
+  .window {
+    position: fixed;
+    left: 0 !important;
+    right: 0;
+    bottom: 0;
+    top: auto !important;
+    width: 100%;
+    max-height: 80svh;
+    border-radius: 24px 24px 0 0;
+    animation: sheetIn .34s var(--spring);
+  }
+
+  @keyframes sheetIn {
+    from {
+      transform: translateY(100%);
+    }
+    to {
+      transform: translateY(0);
+    }
+  }
+
+  .isClosing {
+    animation: sheetOut .2s var(--ease) forwards !important;
+  }
+
+  @keyframes sheetOut {
+    to {
+      transform: translateY(100%);
+      opacity: .6;
+    }
+  }
+
+  .bar {
+    cursor: default;
+    padding: 13px 14px;
+  }
+
+  .body {
+    padding: 20px 20px 30px;
+  }
+}
