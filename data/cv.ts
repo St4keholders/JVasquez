@@ -599,7 +599,7 @@ export const HEADER_WINDOWS: Record<string, WindowContent> = {
     eyebrow: 'Contacto',
     heading: 'Juan Vásquez',
     meta: 'Contador Público titulado',
-    body: `<div class="contact-row"><svg class="contact-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h4l2 5-2.5 1.5a12 12 0 006 6L16 13l5 2v4a2 2 0 01-2 2A16 16 0 013 5a2 2 0 012-2z"/></svg><a href="tel:+573025219775">+57 3025219775</a></div>
+    body: `<div class="contact-row"><svg class="contact-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h4l2 5-2.5 1.5a12 12 0 006 6L16 13l5 2v4a2 2 0 01-2 2A16 16 0 013 5a2 2 0 012-2z"/></svg><a href="tel:+573000407218">+57 300 040 7218</a></div>
       <div class="contact-row"><svg class="contact-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 7l8.5 6 8.5-6"/></svg><a href="mailto:juanandresvm14@gmail.com">juanandresvm14@gmail.com</a></div>
       <div class="contact-row"><svg class="contact-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6 7-11a7 7 0 10-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Medellín, Antioquia, Colombia</span></div>`,
   },

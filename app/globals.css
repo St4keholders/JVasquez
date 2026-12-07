@@ -287,6 +287,19 @@ button {
   margin: 0 0 12px;
 }
 
+.w-body a {
+  color: #BFD4FF;
+  text-decoration: none;
+  font-weight: 500;
+  border-bottom: 1px solid rgba(191,212,255,.35);
+  transition: color .18s var(--ease), border-color .18s var(--ease);
+}
+
+.w-body a:hover {
+  color: #fff;
+  border-color: #fff;
+}
+
 .w-body strong {
   color: #fff;
 }
