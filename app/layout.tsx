@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from 'next';
 import { Inter, Newsreader } from 'next/font/google';
+import { HERO_IMAGES } from '@/data/hero';
 import './globals.css';
 
 const inter = Inter({
@@ -17,14 +18,16 @@ const newsreader = Newsreader({
 });
 
 export const metadata: Metadata = {
-  title: 'Juan Vásquez — Contador Público',
-  description: 'Portafolio profesional de Juan Vásquez — Contador Público',
+  title: 'Juan Vásquez — Contador Público y creador de sistemas',
+  description:
+    'Contador Público titulado. Dirijo, administro y construyo los sistemas que hacen funcionar empresas: contabilidad, procesos, plataformas y automatización.',
 };
 
 export const viewport: Viewport = {
   width: 'device-width',
   initialScale: 1,
   viewportFit: 'cover',
+  themeColor: '#03050C',
 };
 
 export default function RootLayout({
@@ -35,16 +38,9 @@ export default function RootLayout({
   return (
     <html lang="es" className={`${inter.variable} ${newsreader.variable}`}>
       <head>
-        <link
-          rel="preload"
-          as="image"
-          href="https://kedrau7eenlfmyk0.public.blob.vercel-storage.com/HERO%20BORROSA.jpg"
-        />
-        <link
-          rel="preload"
-          as="image"
-          href="https://kedrau7eenlfmyk0.public.blob.vercel-storage.com/HERO%20DESKTOP.jpg"
-        />
+        <link rel="preload" as="image" href={HERO_IMAGES.dayBlur} media="(min-width: 861px)" />
+        <link rel="preload" as="image" href={HERO_IMAGES.nightDesktop} media="(min-width: 861px) and (hover: hover)" />
+        <link rel="preload" as="image" href={HERO_IMAGES.dayMobile} media="(max-width: 860px)" />
       </head>
       <body>{children}</body>
     </html>

@@ -18,7 +18,7 @@
   gap: 9px;
   padding-right: 14px;
   margin-right: 4px;
-  border-right: 1px solid rgba(255,255,255,.30);
+  border-right: 1px solid rgba(255,255,255,.16);
   color: #fff;
   font-size: 14px;
   font-weight: 600;
@@ -27,13 +27,12 @@
   white-space: nowrap;
 }
 
-.dot {
-  width: 9px;
-  height: 9px;
-  border-radius: 50%;
-  background: var(--amber);
-  box-shadow: 0 0 0 3px rgba(232,165,75,.28);
+.mark {
+  width: 22px;
+  height: 22px;
+  border-radius: 6px;
   flex: none;
+  display: block;
 }
 
 .btn {
@@ -49,7 +48,7 @@
 
 .btn:hover,
 .btn:focus-visible {
-  background: rgba(255,255,255,.22);
+  background: rgba(92,140,255,.2);
 }
 
 .btn:active {
@@ -76,10 +75,9 @@
     margin-right: 2px;
   }
 
-  .dot {
-    width: 7px;
-    height: 7px;
-    box-shadow: 0 0 0 2px rgba(232,165,75,.28);
+  .mark {
+    width: 20px;
+    height: 20px;
   }
 
   .btn {

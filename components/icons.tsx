@@ -5,6 +5,22 @@ interface IconProps extends React.SVGProps<SVGSVGElement> {
 }
 
 export const ICONS_MAP: Record<string, (props: React.SVGProps<SVGSVGElement>) => React.JSX.Element> = {
+  bridge: (props) => (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" {...props}>
+      <path d="M2 17h20M3 17c3-6 6-8 9-8s6 2 9 8M7 17v-4.5M12 17V9M17 17v-4.5" />
+    </svg>
+  ),
+  utensils: (props) => (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" {...props}>
+      <path d="M6 3v8a2 2 0 002 2v8M10 3v8a2 2 0 01-2 2M8 3v6M17 21V3c-2 1-3 4-3 7s1 4 3 4" />
+    </svg>
+  ),
+  compass: (props) => (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" {...props}>
+      <circle cx="12" cy="12" r="9" />
+      <path d="M15.5 8.5l-2 5-5 2 2-5z" />
+    </svg>
+  ),
   building: (props) => (
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" {...props}>
       <path d="M3 21h18M5 21V7l7-4 7 4v14M9 9h2M9 13h2M9 17h2" />
