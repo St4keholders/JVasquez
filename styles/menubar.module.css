@@ -55,6 +55,18 @@
   transform: scale(.95);
 }
 
+.cta {
+  text-decoration: none;
+  background: var(--accent-strong);
+  text-shadow: none;
+  margin-left: 2px;
+}
+
+.cta:hover,
+.cta:focus-visible {
+  background: #2F5DE0;
+}
+
 @media (max-width: 860px) {
   .menubar {
     top: 12px;

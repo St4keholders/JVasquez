@@ -14,8 +14,9 @@ export const LOGOS: Record<string, string> = {
   nexo: `${BLOB}/nexo-logo.png`,
 };
 
-/* Posiciones del escritorio: 3 filas de 6 */
+/* Posiciones del escritorio: filas de 6 arriba y de 7 abajo */
 const COL = ['11%', '26.5%', '42%', '57.5%', '73%', '88.5%'];
+const COL7 = ['9%', '22.5%', '36%', '50%', '64%', '77.5%', '91%'];
 
 export const EXPERIENCIA: Experience[] = [
   /* ---------- Fila superior: lo que he creado y dirijo ---------- */
@@ -303,7 +304,7 @@ export const EXPERIENCIA: Experience[] = [
     tag: 'Cliente',
     icon: 'scale',
     tile: 'rgba(150,150,170,.6)',
-    x: COL[0],
+    x: COL7[0],
     y: '67%',
     win: {
       title: 'KC Asesorías Urbanas SAS',
@@ -319,7 +320,7 @@ export const EXPERIENCIA: Experience[] = [
     tag: 'Cliente',
     icon: 'heart',
     tile: 'rgba(200,110,110,.6)',
-    x: COL[1],
+    x: COL7[1],
     y: '71%',
     win: {
       title: 'Fundación Salva Vidas Ya',
@@ -335,7 +336,7 @@ export const EXPERIENCIA: Experience[] = [
     tag: 'Cliente',
     icon: 'vault',
     tile: 'rgba(120,160,150,.6)',
-    x: COL[2],
+    x: COL7[2],
     y: '67%',
     win: {
       title: 'Investment Dennis SAS',
@@ -346,12 +347,28 @@ export const EXPERIENCIA: Experience[] = [
     },
   },
   {
+    id: 'arus',
+    label: 'ARUS',
+    tag: '2024 · Practicante',
+    icon: 'ledger',
+    tile: 'rgba(90,120,220,.6)',
+    x: COL7[3],
+    y: '67%',
+    win: {
+      title: 'ARUS',
+      eyebrow: 'Practicante contable',
+      heading: 'ARUS',
+      meta: '2024 · Un año completo',
+      body: `<p>Práctica profesional en el área contable durante todo 2024.</p>`,
+    },
+  },
+  {
     id: 'montacargas',
     label: 'Montacargas y Transportes',
     tag: '2023 – 2024',
     icon: 'truck',
     tile: 'rgba(232,165,75,.6)',
-    x: COL[3],
+    x: COL7[4],
     y: '71%',
     win: {
       title: 'Montacargas y Transportes LTDA',
@@ -371,7 +388,7 @@ export const EXPERIENCIA: Experience[] = [
     tag: '2022 – 2023',
     icon: 'building',
     tile: 'rgba(96,150,200,.6)',
-    x: COL[4],
+    x: COL7[5],
     y: '67%',
     win: {
       title: 'Khalifa Ingeniería y Construcciones',
@@ -390,7 +407,7 @@ export const EXPERIENCIA: Experience[] = [
     tag: '2020 – 2021',
     icon: 'store',
     tile: 'rgba(120,190,160,.6)',
-    x: COL[5],
+    x: COL7[6],
     y: '71%',
     win: {
       title: 'Antojitos SAS',
@@ -567,10 +584,10 @@ export const HEADER_WINDOWS: Record<string, WindowContent> = {
     eyebrow: 'Contador Público titulado',
     heading: 'Juan Vásquez',
     meta: 'Medellín, Antioquia, Colombia',
-    body: `<p>Contador Público titulado de la Universidad Católica Luis Amigó, con más de cinco años en el área contable, tributaria y financiera. Hoy dirijo y administro empresas que yo mismo he creado o cofundado.</p>
-      <p>Me defino como un <strong>creador de sistemas</strong>: encuentro dónde se traba la operación de una empresa y construyo la solución completa, sea un proceso, un tablero o una plataforma entera. Esa mezcla de criterio contable y capacidad técnica me permite trabajar como un consultor de negocios que no se queda en el diagnóstico: implementa.</p>
+    body: `<p>Contador Público titulado de la Universidad Católica Luis Amigó, con más de cinco años en el área contable, tributaria y financiera. Entre 2020 y 2024 trabajé en el área contable de cuatro empresas: tres como analista, en construcción, transporte y comercio, y un año completo de práctica en ARUS.</p>
+      <p>Me especializo en identificar cuellos de botella dentro de la cadena de valor de la empresa y en resolverlos a través de automatizaciones que eliminan el error humano y liberan carga operativa. Me gusta crear sistemas, y hoy llevo la parte administrativa y de dirección en los proyectos en los que participo.</p>
       <hr class="w-divider">
-      <p class="w-sub">Dirección y emprendimiento</p>
+      <p class="w-sub">Dirección y administración</p>
       <ul class="w-list">
         <li><strong>Stakeholders</strong> — Fundador y director</li>
         <li><strong>11DIEZ</strong> — Cofundador · dirección y administración</li>
@@ -581,6 +598,7 @@ export const HEADER_WINDOWS: Record<string, WindowContent> = {
       <p class="w-sub">Experiencia contable</p>
       <ul class="w-list">
         <li><strong>Montacargas y Transportes LTDA</strong> — Analista contable · 2023–2024</li>
+        <li><strong>ARUS</strong> — Practicante contable · 2024</li>
         <li><strong>Khalifa Ingeniería y Construcciones</strong> — Analista contable · 2022–2023</li>
         <li><strong>Antojitos SAS</strong> — Analista contable · 2020–2021</li>
       </ul>
@@ -592,7 +610,9 @@ export const HEADER_WINDOWS: Record<string, WindowContent> = {
         <li>Creación de sistemas y software</li>
         <li>Agentes de IA</li>
         <li>Excel avanzado y Power BI</li>
-      </ul>`,
+      </ul>
+      <hr class="w-divider">
+      <p><a href="/Juan-Vasquez-Hoja-de-vida.pdf" download>Descargar hoja de vida completa (PDF)</a></p>`,
   },
   contacto: {
     title: 'Contacto',
