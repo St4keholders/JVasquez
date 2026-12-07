@@ -17,6 +17,10 @@
   --glass-hi: rgba(255,255,255,.12);
   --glass-shadow: 0 8px 32px rgba(0,0,0,.45), 0 2px 8px rgba(0,0,0,.3);
 
+  --img-blur: url("https://kedrau7eenlfmyk0.public.blob.vercel-storage.com/HERO%20BORROSA.jpg");
+  --img-night: url("https://kedrau7eenlfmyk0.public.blob.vercel-storage.com/HERO%20DESKTOP%20NITIDO.jpg");
+  --img-mobile: url("https://kedrau7eenlfmyk0.public.blob.vercel-storage.com/HERO%20CELULAR.jpg");
+
   --ease: cubic-bezier(.22,.61,.36,1);
   --spring: cubic-bezier(.34,1.4,.5,1);
 }

@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from 'next';
 import { Inter, Newsreader } from 'next/font/google';
+import { HERO_IMAGES } from '@/data/hero';
 import './globals.css';
 
 const inter = Inter({
@@ -36,6 +37,11 @@ export default function RootLayout({
 }) {
   return (
     <html lang="es" className={`${inter.variable} ${newsreader.variable}`}>
+      <head>
+        <link rel="preload" as="image" href={HERO_IMAGES.dayBlur} media="(min-width: 861px)" />
+        <link rel="preload" as="image" href={HERO_IMAGES.nightDesktop} media="(min-width: 861px) and (hover: hover)" />
+        <link rel="preload" as="image" href={HERO_IMAGES.dayMobile} media="(max-width: 860px)" />
+      </head>
       <body>{children}</body>
     </html>
   );
