@@ -2,23 +2,23 @@
    TOKENS & RESET — Portafolio Juan Vásquez
    ============================================================ */
 :root {
-  --deep: #152B3D;
-  --amber: #E8A54B;
-  --ink: #000;
-  --paper: #fff;
+  --night: #03050C;
+  --deep: #E9EEF9;          /* texto principal sobre la noche */
+  --muted: rgba(233,238,249,.62);
+  --line: rgba(233,238,249,.12);
+  --accent: #5C8CFF;        /* azul Stakeholders, aclarado para contraste */
+  --accent-strong: #3B6EFF;
+  --ink: #E9EEF9;
+  --paper: #03050C;
 
-  --glass-bg: rgba(255,255,255,.16);
-  --glass-bg-strong: rgba(255,255,255,.30);
-  --glass-brd: rgba(255,255,255,.34);
-  --glass-hi: rgba(255,255,255,.65);
-  --glass-shadow: 0 8px 32px rgba(10,30,50,.22), 0 2px 8px rgba(10,30,50,.14);
+  --glass-bg: rgba(16,22,44,.42);
+  --glass-bg-strong: rgba(10,14,30,.78);
+  --glass-brd: rgba(255,255,255,.14);
+  --glass-hi: rgba(255,255,255,.12);
+  --glass-shadow: 0 8px 32px rgba(0,0,0,.45), 0 2px 8px rgba(0,0,0,.3);
 
   --ease: cubic-bezier(.22,.61,.36,1);
   --spring: cubic-bezier(.34,1.4,.5,1);
-
-  --img-blur: url("https://kedrau7eenlfmyk0.public.blob.vercel-storage.com/HERO%20BORROSA.jpg");
-  --img-sharp: url("https://kedrau7eenlfmyk0.public.blob.vercel-storage.com/HERO%20DESKTOP.jpg");
-  --img-mobile: url("https://kedrau7eenlfmyk0.public.blob.vercel-storage.com/HERO%20CELULAR.jpg");
 }
 
 *, *::before, *::after {
@@ -43,7 +43,7 @@ body {
 }
 
 :focus-visible {
-  outline: 2px solid var(--amber);
+  outline: 2px solid var(--accent);
   outline-offset: 3px;
   border-radius: 4px;
 }
@@ -73,7 +73,9 @@ button {
 .w-eyebrow {
   font-size: 12px;
   font-weight: 600;
-  color: rgba(21,43,61,.6);
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  color: var(--accent);
   margin: 0 0 4px;
 }
 
@@ -88,7 +90,7 @@ button {
 .w-meta {
   font-size: 12.5px;
   font-weight: 500;
-  color: rgba(21,43,61,.62);
+  color: var(--muted);
   margin: 0 0 16px;
 }
 
@@ -122,12 +124,13 @@ button {
   width: 5px;
   height: 5px;
   border-radius: 50%;
-  background: var(--amber);
+  background: var(--accent);
+  box-shadow: 0 0 8px rgba(92,140,255,.7);
 }
 
 .w-divider {
   height: 1px;
-  background: rgba(21,43,61,.14);
+  background: var(--line);
   margin: 18px 0;
   border: none;
 }
@@ -142,8 +145,8 @@ button {
   width: 58px;
   height: 58px;
   border-radius: 14px;
-  border: 1px solid rgba(255,255,255,.7);
-  box-shadow: 0 3px 10px rgba(10,30,50,.14);
+  border: 1px solid rgba(255,255,255,.16);
+  box-shadow: 0 3px 10px rgba(0,0,0,.4);
   margin: 0 0 14px;
   overflow: hidden;
 }
@@ -168,9 +171,9 @@ button {
   gap: 8px;
   padding: 9px 15px;
   border-radius: 24px;
-  background: rgba(255,255,255,.46);
-  border: 1px solid rgba(255,255,255,.62);
-  box-shadow: 0 2px 8px rgba(10,30,50,.12), inset 0 1px 0 rgba(255,255,255,.75);
+  background: rgba(255,255,255,.07);
+  border: 1px solid rgba(255,255,255,.16);
+  box-shadow: 0 2px 8px rgba(0,0,0,.3), inset 0 1px 0 rgba(255,255,255,.08);
   color: var(--deep);
   font-size: 12.5px;
   font-weight: 600;
@@ -186,7 +189,8 @@ button {
 }
 
 .w-link:hover {
-  background: rgba(255,255,255,.82);
+  background: rgba(59,110,255,.28);
+  border-color: rgba(92,140,255,.6);
   transform: translateY(-1px);
 }
 
@@ -209,14 +213,14 @@ button {
 .bar__track {
   height: 6px;
   border-radius: 4px;
-  background: rgba(21,43,61,.14);
+  background: var(--line);
   overflow: hidden;
 }
 
 .bar__fill {
   height: 100%;
   border-radius: 4px;
-  background: var(--deep);
+  background: linear-gradient(90deg, var(--accent-strong), #BFD4FF);
 }
 
 .contact-row {
@@ -224,7 +228,7 @@ button {
   align-items: center;
   gap: 11px;
   padding: 11px 0;
-  border-bottom: 1px solid rgba(21,43,61,.1);
+  border-bottom: 1px solid var(--line);
 }
 
 .contact-row:last-of-type {
@@ -236,7 +240,7 @@ button {
   width: 17px;
   height: 17px;
   flex: none;
-  color: rgba(21,43,61,.5);
+  color: var(--accent);
 }
 
 .contact-row a {
@@ -247,6 +251,40 @@ button {
 
 .contact-row a:hover {
   text-decoration: underline;
+}
+
+/* Etiquetas (stack, herramientas) */
+.w-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0 0 14px;
+}
+
+.w-chips span {
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 500;
+  background: rgba(59,110,255,.14);
+  border: 1px solid rgba(92,140,255,.32);
+  color: #DCE6FF;
+}
+
+.w-status {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 11.5px;
+  font-weight: 600;
+  background: rgba(59,110,255,.2);
+  border: 1px solid rgba(92,140,255,.5);
+  color: #DCE6FF;
+  margin: 0 0 12px;
+}
+
+.w-body strong {
+  color: #fff;
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -9,7 +9,8 @@ export function MenuBar({ onOpenWindow }: MenuBarProps) {
   return (
     <header className={`${styles.menubar} glass`}>
       <div className={styles.brand}>
-        <span className={styles.dot} />
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img className={styles.mark} src="/jv.svg" alt="" width={22} height={22} />
         <span className={styles.brandText}>Juan Vásquez</span>
       </div>
       <button
