@@ -1,5 +1,6 @@
 import React from 'react';
 import styles from '@/styles/menubar.module.css';
+import { CV_PDF } from '@/data/hero';
 
 interface MenuBarProps {
   onOpenWindow: (id: string, triggerEl?: HTMLElement | null) => void;
@@ -27,6 +28,9 @@ export function MenuBar({ onOpenWindow }: MenuBarProps) {
       >
         Contacto
       </button>
+      <a className={`${styles.btn} ${styles.cta}`} href={CV_PDF} download>
+        CV en PDF
+      </a>
     </header>
   );
 }

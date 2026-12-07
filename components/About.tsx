@@ -1,25 +1,23 @@
 import React from 'react';
 import styles from '@/styles/about.module.css';
+import { CV_PDF } from '@/data/hero';
 
 export function About() {
   return (
     <section className={styles.about}>
       <div className={styles.inner}>
-        <p className={styles.kicker}>Acerca de mí</p>
-        <h2 className={styles.head}>
-          Contador de formación. <em>Creador de sistemas</em> por convicción.
-        </h2>
+        <h2 className={styles.head}>Acerca de mí</h2>
         <div className={styles.grid}>
           <div className={styles.body}>
             <p>
-              Soy Contador Público titulado y llevo más de cinco años en el área contable, tributaria y financiera. Esa base me enseñó a ver las empresas como sistemas: cada área depende de otra y un error pequeño en un punto se paga caro en el siguiente.
+              Me especializo en identificar cuellos de botella dentro de la cadena de valor de la empresa y en resolverlos a través de automatizaciones que eliminan el error humano y liberan carga operativa. Estar en el área contable, tributaria y financiera durante más de cinco años me permitió entender las empresas como sistemas interconectados, y de ahí viene lo que más disfruto: crear sistemas que hagan que la operación funcione en orden.
             </p>
             <p>
-              Hoy dirijo y administro empresas que he creado o cofundado: Stakeholders, 11DIEZ, LectaIA y Mirentaya. Ahí me encargo del presupuesto, los proveedores, los clientes, los equipos y los informes para socios. Y cuando un proceso se traba, no busco qué herramienta comprar: construyo la que hace falta, desde un tablero hasta una plataforma completa.
+              Hoy llevo esa forma de trabajar a la parte administrativa y de dirección de los proyectos en los que participo, como Stakeholders, 11DIEZ, LectaIA y Mirentaya. Trabajo bien en equipo, valoro el feedback y soy el primero en reconocer cuando no tengo la respuesta, pero también el primero en ponerme a encontrarla.
             </p>
-            <p>
-              Trabajo bien en equipo, valoro el feedback y soy el primero en reconocer cuando no tengo la respuesta, pero también el primero en ponerme a encontrarla.
-            </p>
+            <a className={styles.download} href={CV_PDF} download>
+              Descargar hoja de vida (PDF)
+            </a>
           </div>
           <dl className={styles.side}>
             <div className={styles.stat}>
@@ -28,7 +26,7 @@ export function About() {
             </div>
             <div className={styles.stat}>
               <dt>Enfoque</dt>
-              <dd>Dirección administrativa y sistemas</dd>
+              <dd>Gestión administrativa y sistemas</dd>
             </div>
             <div className={styles.stat}>
               <dt>Ubicación</dt>

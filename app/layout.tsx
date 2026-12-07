@@ -20,7 +20,7 @@ const newsreader = Newsreader({
 export const metadata: Metadata = {
   title: 'Juan Vásquez — Contador Público y creador de sistemas',
   description:
-    'Contador Público titulado. Dirijo, administro y construyo los sistemas que hacen funcionar empresas: contabilidad, procesos, plataformas y automatización.',
+    'Contador Público titulado con experiencia en gestión administrativa, contable y tributaria, y en la creación de sistemas que ordenan la operación de las empresas.',
 };
 
 export const viewport: Viewport = {

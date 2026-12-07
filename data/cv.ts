@@ -567,10 +567,10 @@ export const HEADER_WINDOWS: Record<string, WindowContent> = {
     eyebrow: 'Contador Público titulado',
     heading: 'Juan Vásquez',
     meta: 'Medellín, Antioquia, Colombia',
-    body: `<p>Contador Público titulado de la Universidad Católica Luis Amigó, con más de cinco años en el área contable, tributaria y financiera. Hoy dirijo y administro empresas que yo mismo he creado o cofundado.</p>
-      <p>Me defino como un <strong>creador de sistemas</strong>: encuentro dónde se traba la operación de una empresa y construyo la solución completa, sea un proceso, un tablero o una plataforma entera. Esa mezcla de criterio contable y capacidad técnica me permite trabajar como un consultor de negocios que no se queda en el diagnóstico: implementa.</p>
+    body: `<p>Contador Público titulado de la Universidad Católica Luis Amigó, con más de cinco años en el área contable, tributaria y financiera. Fui analista contable en tres empresas entre 2020 y 2024, en construcción, transporte y comercio.</p>
+      <p>Me especializo en identificar cuellos de botella dentro de la cadena de valor de la empresa y en resolverlos a través de automatizaciones que eliminan el error humano y liberan carga operativa. Me gusta crear sistemas, y hoy llevo la parte administrativa y de dirección en los proyectos en los que participo.</p>
       <hr class="w-divider">
-      <p class="w-sub">Dirección y emprendimiento</p>
+      <p class="w-sub">Dirección y administración</p>
       <ul class="w-list">
         <li><strong>Stakeholders</strong> — Fundador y director</li>
         <li><strong>11DIEZ</strong> — Cofundador · dirección y administración</li>
@@ -592,7 +592,9 @@ export const HEADER_WINDOWS: Record<string, WindowContent> = {
         <li>Creación de sistemas y software</li>
         <li>Agentes de IA</li>
         <li>Excel avanzado y Power BI</li>
-      </ul>`,
+      </ul>
+      <hr class="w-divider">
+      <p><a href="/Juan-Vasquez-Hoja-de-vida.pdf" download>Descargar hoja de vida completa (PDF)</a></p>`,
   },
   contacto: {
     title: 'Contacto',

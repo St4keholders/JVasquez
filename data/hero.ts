@@ -6,3 +6,6 @@ export const HERO_IMAGES = {
   dayMobile: `${BLOB}/HERO%20CELULAR.jpg`,
   nightMobile: `${BLOB}/HERO%20CELULAR%20NITIDA.jpg`,
 };
+
+/* Hoja de vida en PDF (public/). Se regenera cuando cambie el contenido. */
+export const CV_PDF = '/Juan-Vasquez-Hoja-de-vida.pdf';
